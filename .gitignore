@@ -17,7 +17,11 @@ bin/
 
 ### NetBeans ###
 /nbproject/private/
+<<<<<<< HEAD
 /nbbuild/
+=======
+3/nbbuild/
+>>>>>>> 1cd158d3b039ad662eaccbc8fba76c5f92f65145
 /dist/
 /nbdist/
 /.nb-gradle/
@@ -31,3 +35,8 @@ bin/
 # Personales
 .idea
 *.iml
+
+### intellij ###
+.idea/
+*.log
+
